@@ -112,7 +112,7 @@ def suggest(q):
             continue
     return []
 
-MAIN = os.environ.get("DELUXE_MAIN", "https://deluxe-main.vercel.app")
+MAIN = os.environ.get("DELUXE_MAIN", "https://deluxemain.com")
 
 def probe(site):
     """Up = any HTTP answer below 500 (a 401 from a sign-in page still means the site is online)."""
